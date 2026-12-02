@@ -4,10 +4,10 @@ export function HeroSection({ content }: { content: Awaited<ReturnType<typeof ge
   return (<>
 <section className="hero">
         <div>
-          <span className="eyebrow">AI ENGINEERING · DATA · AUTOMATION</span>
+          <span className="eyebrow">SOFTWARE ASSURANCE · AI ENGINEERING · CONSULTING</span>
           <h1>{content.headline}</h1>
           <p className="intro">{content.introduction}</p>
-          <a className="button" href="#contact">Start a conversation ↗</a>
+          <a className="button" href="#assurance">Explore Software Assurance ↗</a>
           <p className="principles">
             Human oversight · Measurable quality · Clear accountability
           </p>
