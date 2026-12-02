@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Ragwar Tech | Purposeful AI & Automation",
+  title: "Ragwar Tech & Consulting | Software Assurance & AI Engineering",
   description:
-    "AI engineering, knowledge systems, and workflow automation. " +
+    "Software assurance, AI engineering, data analytics and governance consulting. " +
     "Build with purpose. Verify with evidence. Govern with integrity."
 };
 
