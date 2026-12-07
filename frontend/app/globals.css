@@ -50,3 +50,17 @@ h2{font-size:35px}
 footer{padding:25px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.governed-model{border-top:1px solid var(--line)}
+.governed-model figure{max-width:48rem;margin:0}
+.governed-model ul,.governed-model ol{list-style:none;padding:0;margin:0}
+.model-steps li,.model-outcomes li{border:1px solid var(--line);background:white;padding:1rem 1.25rem}
+.model-steps li{position:relative;margin-bottom:1.25rem}
+.model-steps li::after{content:"";position:absolute;top:100%;left:50%;width:1px;height:1.25rem;background:var(--green)}
+.model-steps h3{font-size:1.125rem;font-weight:700;margin:0}
+.governed-model li p{margin:.25rem 0 0}
+.model-outcomes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.model-outcomes li:first-child{background:#e9f3e8}
+.model-outcomes li:last-child{background:#faece8}
+.governed-model figcaption{margin-top:1rem;line-height:1.5}
+@media(max-width:540px){.model-outcomes{grid-template-columns:1fr}}
