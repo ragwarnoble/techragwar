@@ -3,7 +3,10 @@ export function SiteHeader() {
   return (<>
 <a className="skip" href="#main">Skip to content</a>
     <header>
-      <a className="brand" href="/">RAGWAR <span>TECH</span></a>
+      <a className="brand brand-with-logo" href="/">
+        <img src="/ragwartech-logo.webp" alt="" width={176} height={156} />
+        <span className="brand-wordmark">RAGWAR <span>TECH</span></span>
+      </a>
       <nav aria-label="Main navigation">
         <a href="/#services">Capabilities</a>
         <a href="/#approach">Our approach</a>
