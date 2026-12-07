@@ -15,7 +15,7 @@ export function ServicesSection({ content }: { content: Awaited<ReturnType<typeo
 
           return (
             <li key={capability.slug} id={capability.slug === "software-assurance" ? "assurance" : undefined}>
-              <Link href={`/capabilities/${capability.slug}`} className="capability-card" aria-labelledby={`card-${capability.slug}`}>
+              <Link href={capability.slug === "governance" ? "#governed-engineering" : `/capabilities/${capability.slug}`} className="capability-card" aria-labelledby={`card-${capability.slug}`}>
                 <CapabilityIcon path={capability.iconPath} />
                 <h3 id={`card-${capability.slug}`}>{capability.title}</h3>
                 <p>{description}</p>

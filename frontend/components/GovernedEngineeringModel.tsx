@@ -1,6 +1,8 @@
+import Link from "next/link";
+
 export function GovernedEngineeringModel() {
   return (
-    <section className="governed-model" aria-labelledby="governed-model-heading">
+    <section id="governed-engineering" className="governed-model" aria-labelledby="governed-model-heading">
       <h2 id="governed-model-heading">Governed Engineering Model</h2>
       <p>From human intent through AI-assisted engineering, verification and controlled execution.</p>
       <details name="home-details">
@@ -39,6 +41,7 @@ export function GovernedEngineeringModel() {
           </ul>
         </details>
       </details>
+      <Link href="/capabilities/governance" className="button">Explore governance services →</Link>
     </section>
   );
 }

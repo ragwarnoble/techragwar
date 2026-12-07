@@ -63,6 +63,19 @@ export const capabilities = [
     ],
     "deliverable": "A governance design, evaluation evidence and a record of the controls and scenarios assessed.",
     "iconPath": "M12 4v15 M6 19h12 M5 7h14 M7 7l-3 6h6L7 7zm10 0l-3 6h6l-3-6z"
+  },
+  {
+    "slug": "governance",
+    "title": "Governance",
+    "summary": "Define who can approve, what may execute, and how decisions are evidenced.",
+    "intro": "Ragwar helps teams translate business intent and risk into explicit decision rights, enforceable execution boundaries and reviewable evidence.",
+    "work": [
+      "Define policy, accountable roles, allowed actions and escalation paths for each workload.",
+      "Separate verification, human approval and execution authorization. Apply scope, expiry and revocation checks at the execution boundary.",
+      "Connect gate outcomes, evaluations, target revisions and authorization decisions to an evidence record. Verify blocked and authorized paths in the intended environment."
+    ],
+    "deliverable": "A governed workflow design, a responsibility and control map, and an evidence plan covering test cases, operational checks and unresolved enforcement gaps.",
+    "iconPath": "M12 3l8 4-8 4-8-4 8-4z M4 12l8 4 8-4 M4 17l8 4 8-4"
   }
 ];
 
