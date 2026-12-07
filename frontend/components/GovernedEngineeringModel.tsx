@@ -3,7 +3,7 @@ export function GovernedEngineeringModel() {
     <section className="governed-model" aria-labelledby="governed-model-heading">
       <h2 id="governed-model-heading">Governed Engineering Model</h2>
       <p>From human intent through AI-assisted engineering, verification and controlled execution.</p>
-      <details>
+      <details name="home-details">
         <summary>Explore the governance workflow</summary>
         <figure>
           <img

@@ -134,33 +134,6 @@ footer{padding:25px}
   }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  @supports (animation-timeline: view()) and (animation-range: entry 0% entry 100%) {
-    .home-page :is(.cards article, .model-steps li, .model-outcomes li) {
-      animation: home-card-enter linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 75%;
-    }
-
-    .home-page :is(.cards article, .model-steps li, .model-outcomes li):nth-child(3n+2) {
-      animation-range: entry 8% entry 85%;
-    }
-
-    .home-page :is(.cards article, .model-steps li):nth-child(3n+3) {
-      animation-range: entry 16% entry 95%;
-    }
-
-    .home-page :is(.cards article, .model-steps li, .model-outcomes li):focus-within {
-      animation: none;
-    }
-  }
-}
-
-@keyframes home-card-enter {
-  from { translate: 0 .75rem; }
-  to { translate: 0 0; }
-}
-
 .home-page section {
   padding-block: clamp(2rem, 4vw, 3.5rem);
 }
@@ -237,4 +210,61 @@ footer{padding:25px}
 .home-page .model-text {
   max-width: 48rem;
   margin-top: .75rem;
+}
+
+.home-page .approach {
+  display: block;
+}
+
+.home-page > section:not(.hero) {
+  margin: .75rem clamp(.75rem, 2vw, 1.5rem);
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+  border-radius: 1.25rem;
+}
+
+.home-page #services {
+  background: #fff;
+}
+
+.home-page > section > p,
+.home-page #assurance p {
+  max-width: 70ch;
+}
+
+.home-page summary {
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.home-page summary:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 4px;
+}
+
+.home-page .governed-model summary:focus-visible {
+  outline-color: #d6ed9a;
+}
+
+.home-page details + details,
+.home-page #assurance + details {
+  margin-top: .35rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) and (animation-range: entry 0% entry 100%) {
+    .home-page > section:not(.hero) {
+      animation: home-section-enter linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 36%;
+    }
+
+    .home-page > section:is(:focus-within, :target, :has(details[open]), :has(:target)) {
+      animation: none;
+    }
+  }
+}
+
+@keyframes home-section-enter {
+  from { opacity: .68; translate: 0 .65rem; }
+  to { opacity: 1; translate: 0 0; }
 }
