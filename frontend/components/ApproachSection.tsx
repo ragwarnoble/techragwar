@@ -1,5 +1,3 @@
-import { Assistant } from "./Assistant";
-
 export function ApproachSection() {
   return (
     <section id="approach" className="approach">
@@ -7,7 +5,7 @@ export function ApproachSection() {
       <h2>Build with purpose. Verify with evidence. <em>Govern with integrity.</em></h2>
       <p>We agree on what success looks like, then use testing and human review to decide what is ready for the next step.</p>
       <details name="home-details">
-        <summary>More about our approach and portfolio</summary>
+        <summary>More about our approach</summary>
         <p>We begin with your team’s real problem and build a focused solution grounded in service, education and responsible technology.</p>
         <h3>A note from the founder</h3>
         <p>
@@ -17,10 +15,6 @@ export function ApproachSection() {
           the exception. I bring those same questions to software and AI
           projects at Ragwar.
         </p>
-        <Assistant enabled={
-          process.env.RAG_CHAT_ENABLED === "true" &&
-          Boolean(process.env.RAG_API_URL)
-        } />
       </details>
     </section>
   );
