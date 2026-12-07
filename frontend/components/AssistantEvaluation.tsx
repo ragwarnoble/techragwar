@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 const evaluationDimensions = [
   {
     title: "Retrieval quality",
@@ -49,7 +47,7 @@ export function AssistantEvaluation() {
           open risks and trade-offs documented.
         </p>
       </details>
-      <p><Link className="button" href="/#contact">Discuss an AI assistant evaluation ↗</Link></p>
+      <p><a className="button" href="mailto:client.service@ragwartech.com?subject=AI%20assistant%20evaluation">Discuss an AI assistant evaluation ↗</a></p>
     </section>
   );
 }
