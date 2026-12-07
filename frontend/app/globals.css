@@ -341,3 +341,19 @@ footer{padding:25px}
 .capability-detail .button {
   margin-top: 1rem;
 }
+
+@media (min-width: 851px) {
+  .home-page .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  }
+
+  .home-page .hero > :first-child {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .home-page .hero > .blueprint {
+    grid-column: 1;
+    grid-row: 1;
+  }
+}
