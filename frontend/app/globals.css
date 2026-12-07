@@ -160,3 +160,67 @@ footer{padding:25px}
   from { translate: 0 .75rem; }
   to { translate: 0 0; }
 }
+
+.home-page section {
+  padding-block: clamp(2rem, 4vw, 3.5rem);
+}
+
+.home-page .hero {
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.home-page .hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.home-page .orbit {
+  width: 11rem;
+  height: 11rem;
+  margin-block: 1.25rem;
+}
+
+.home-page h2 {
+  margin-block: .65rem 1rem;
+}
+
+.home-page .cards {
+  margin-top: 1rem;
+}
+
+.home-page .cards article {
+  padding: 1rem;
+}
+
+.home-page .cards h3 {
+  margin: .5rem 0;
+  font-size: 1.125rem;
+}
+
+.home-page .cards p {
+  margin: 0;
+}
+
+.home-page summary {
+  width: fit-content;
+  min-height: 2.75rem;
+  padding-block: .65rem;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.home-page .governed-model > p {
+  color: #e3ede2;
+}
+
+.home-page .governed-model summary:focus-visible {
+  outline: 3px solid #d6ed9a;
+  outline-offset: 4px;
+}
+
+.home-page .governed-model summary {
+  color: #e4f1d3;
+}
+
+.home-page .contact p {
+  margin-bottom: 1rem;
+}

@@ -11,13 +11,16 @@ export function ServicesSection({ content }: { content: Awaited<ReturnType<typeo
           <p>Reviews are scoped to agreed requirements and available evidence; they are not certifications or guarantees of compliance or production readiness.</p>
           <a className="button" href="#contact">Request an assurance assessment ↗</a>
         </div>
-        <div className="cards">
-          {content.services.map((service, i) => <article key={i}>
-            <span className="eyebrow">{String(i + 1).padStart(2, "0")} ↗</span>
-            <h3>{service.title}</h3>
-            <p>{service.description}</p>
-          </article>)}
-        </div>
+        <details>
+          <summary>Explore all capabilities</summary>
+          <div className="cards">
+            {content.services.map((service, i) => <article key={i}>
+              <span className="eyebrow">{String(i + 1).padStart(2, "0")} ↗</span>
+              <h3>{service.title}</h3>
+              <p>{service.description}</p>
+            </article>)}
+          </div>
+        </details>
       </section>
   </>);
 }
