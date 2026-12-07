@@ -224,3 +224,17 @@ footer{padding:25px}
 .home-page .contact p {
   margin-bottom: 1rem;
 }
+
+.home-page .model-graphic {
+  display: block;
+  width: 100%;
+  max-width: 36rem;
+  height: auto;
+  margin-top: .75rem;
+  border-radius: .85rem;
+}
+
+.home-page .model-text {
+  max-width: 48rem;
+  margin-top: .75rem;
+}

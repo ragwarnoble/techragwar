@@ -6,6 +6,19 @@ export function GovernedEngineeringModel() {
       <details>
         <summary>Explore the governance workflow</summary>
         <figure>
+          <img
+            className="model-graphic"
+            src="/governed-engineering-model.webp"
+            width={840}
+            height={1050}
+            loading="lazy"
+            decoding="async"
+            alt="Ragwar Governed Engineering Model. Read the diagram as text below."
+          />
+          <figcaption>Target architecture for language-neutral delivery. Runtime enforcement is verified separately for each workload and environment.</figcaption>
+        </figure>
+        <details className="model-text">
+          <summary>Read the diagram as text</summary>
           <ol className="model-steps" role="list">
             <li>
               <h3>Human intent and business requirements</h3>
@@ -24,8 +37,7 @@ export function GovernedEngineeringModel() {
             <li><strong>Authorized</strong><p>Controlled execution proceeds under current, scoped authorization.</p></li>
             <li><strong>Blocked</strong><p>Missing or denied requirements stop execution for remediation.</p></li>
           </ul>
-          <figcaption>Target architecture for language-neutral delivery. Runtime enforcement is verified separately for each workload and environment.</figcaption>
-        </figure>
+        </details>
       </details>
     </section>
   );
