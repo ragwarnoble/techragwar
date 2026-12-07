@@ -82,32 +82,32 @@ footer{padding:25px}
   box-shadow: 0 .35rem 1.2rem #132e2a0d;
 }
 
-.home-page .governed-model {
+.governed-model {
   background: #173930;
   color: #f7f8f2;
   border: 0;
   border-radius: 1.25rem 3.25rem 0 0;
 }
 
-.home-page .governed-model figure {
+.governed-model figure {
   display: grid;
   gap: .9rem;
 }
 
-.home-page .governed-model li {
+.governed-model li {
   color: var(--ink);
   border-radius: .75rem;
 }
 
-.home-page .model-steps li::after {
+.governed-model .model-steps li::after {
   background: #a8ba9f;
 }
 
-.home-page .model-steps li:last-child {
+.governed-model .model-steps li:last-child {
   margin-bottom: .35rem;
 }
 
-.home-page .model-steps li:last-child::after {
+.governed-model .model-steps li:last-child::after {
   height: 1.25rem;
 }
 
@@ -129,7 +129,7 @@ footer{padding:25px}
 }
 
 @media (max-width: 540px) {
-  .home-page .governed-model {
+  .governed-model {
     border-top-right-radius: 1.75rem;
   }
 }
@@ -181,16 +181,16 @@ footer{padding:25px}
   font-weight: 700;
 }
 
-.home-page .governed-model > p {
+.governed-model > p {
   color: #e3ede2;
 }
 
-.home-page .governed-model summary:focus-visible {
+.governed-model summary:focus-visible {
   outline: 3px solid #d6ed9a;
   outline-offset: 4px;
 }
 
-.home-page .governed-model summary {
+.governed-model summary {
   color: #e4f1d3;
 }
 
@@ -198,7 +198,7 @@ footer{padding:25px}
   margin-bottom: 1rem;
 }
 
-.home-page .model-graphic {
+.governed-model .model-graphic {
   display: block;
   width: 100%;
   max-width: 36rem;
@@ -207,7 +207,7 @@ footer{padding:25px}
   border-radius: .85rem;
 }
 
-.home-page .model-text {
+.governed-model .model-text {
   max-width: 48rem;
   margin-top: .75rem;
 }
@@ -241,7 +241,7 @@ footer{padding:25px}
   outline-offset: 4px;
 }
 
-.home-page .governed-model summary:focus-visible {
+.governed-model summary:focus-visible {
   outline-color: #d6ed9a;
 }
 
@@ -356,4 +356,18 @@ footer{padding:25px}
     grid-column: 1;
     grid-row: 1;
   }
+}
+
+.capability-detail .governed-model {
+  margin-block: 1.5rem;
+  padding: clamp(1rem, 4vw, 2rem);
+  border-radius: 1.25rem;
+}
+
+.governed-model .model-text summary {
+  width: fit-content;
+  min-height: 2.75rem;
+  padding-block: .65rem;
+  cursor: pointer;
+  font-weight: 700;
 }

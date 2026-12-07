@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CapabilityIcon } from "../../../components/CapabilityIcon";
+import { GovernedEngineeringModel } from "../../../components/GovernedEngineeringModel";
 import { SiteHeader } from "../../../components/SiteHeader";
 import { SiteFooter } from "../../../components/SiteFooter";
 import { capabilities, getCapability } from "../../../lib/capabilities";
@@ -35,6 +36,7 @@ export default async function CapabilityPage({ params }: Props) {
             <h1 id="capability-title">{capability.title}</h1>
             <p>{capability.intro}</p>
           </div>
+          {capability.slug === "governance" && <GovernedEngineeringModel />}
           <h2>What we do</h2>
           <ul>{capability.work.map((item) => <li key={item}>{item}</li>)}</ul>
           <h2>What you receive</h2>
