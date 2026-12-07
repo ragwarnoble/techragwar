@@ -64,3 +64,99 @@ footer{padding:25px}
 .model-outcomes li:last-child{background:#faece8}
 .governed-model figcaption{margin-top:1rem;line-height:1.5}
 @media(max-width:540px){.model-outcomes{grid-template-columns:1fr}}
+
+.home-page .blueprint {
+  border: 1px solid #476d58;
+  border-radius: 1.25rem;
+  box-shadow: 0 1rem 2.75rem #132e2a24;
+  background-image:
+    radial-gradient(ellipse at 68% 35%, #4e7658 0%, transparent 68%),
+    linear-gradient(#ffffff14 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff14 1px, transparent 1px);
+  background-size: auto, 32px 32px, 32px 32px;
+}
+
+.home-page .cards article {
+  border-radius: .9rem;
+  border-top: 3px solid #547659;
+  box-shadow: 0 .35rem 1.2rem #132e2a0d;
+}
+
+.home-page .governed-model {
+  background: #173930;
+  color: #f7f8f2;
+  border: 0;
+  border-radius: 1.25rem 3.25rem 0 0;
+}
+
+.home-page .governed-model figure {
+  display: grid;
+  gap: .9rem;
+}
+
+.home-page .governed-model li {
+  color: var(--ink);
+  border-radius: .75rem;
+}
+
+.home-page .model-steps li::after {
+  background: #a8ba9f;
+}
+
+.home-page .model-steps li:last-child {
+  margin-bottom: .35rem;
+}
+
+.home-page .model-steps li:last-child::after {
+  height: 1.25rem;
+}
+
+.home-page .approach {
+  background: #e7edde;
+}
+
+.home-page .assistant {
+  border-radius: .9rem;
+}
+
+.home-page .contact {
+  background: #edf1e7;
+  border-top: 1px solid var(--line);
+}
+
+.home-page :is(section[id], #assurance) {
+  scroll-margin-block-start: 1.5rem;
+}
+
+@media (max-width: 540px) {
+  .home-page .governed-model {
+    border-top-right-radius: 1.75rem;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) and (animation-range: entry 0% entry 100%) {
+    .home-page :is(.cards article, .model-steps li, .model-outcomes li) {
+      animation: home-card-enter linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 75%;
+    }
+
+    .home-page :is(.cards article, .model-steps li, .model-outcomes li):nth-child(3n+2) {
+      animation-range: entry 8% entry 85%;
+    }
+
+    .home-page :is(.cards article, .model-steps li):nth-child(3n+3) {
+      animation-range: entry 16% entry 95%;
+    }
+
+    .home-page :is(.cards article, .model-steps li, .model-outcomes li):focus-within {
+      animation: none;
+    }
+  }
+}
+
+@keyframes home-card-enter {
+  from { translate: 0 .75rem; }
+  to { translate: 0 0; }
+}

@@ -11,7 +11,7 @@ export default async function Home() {
   const content = await getSiteContent();
   return <>
     <SiteHeader />
-    <main id="main">
+    <main id="main" className="home-page">
       <HeroSection content={content} />
       <ServicesSection content={content} />
       <GovernedEngineeringModel />
