@@ -5,12 +5,22 @@ export type SiteContent = {
 };
 
 export const localContent: SiteContent = {
-  headline: "Purposeful AI. Practical results.",
+  headline: "Engineering trust into an AI-driven economy.",
   introduction:
-    "Ragwar Tech helps organizations turn complex data and repetitive work " +
-    "into useful, accountable software. Start with one problem. " +
-    "Build the evidence to move forward.",
+    "Ragwar Tech & Consulting helps organizations build, evaluate and govern " +
+    "software, data and AI systems with measurable business outcomes, " +
+    "reliable engineering and accountable human oversight.",
   services: [
+    {
+      title: "Software Assurance",
+      description:
+        "Assess conventional and AI-generated software for correctness, security, reliability, and release readiness. Identify risks and verify agreed remediation."
+    },
+    {
+      title: "Data engineering & financial analytics",
+      description:
+        "Build validated data pipelines and assess financial calculations, reconciliation and operational integrity."
+    },
     {
       title: "AI & knowledge systems",
       description:

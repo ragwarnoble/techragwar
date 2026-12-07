@@ -1,17 +1,30 @@
+import Link from "next/link";
 import type { getSiteContent } from "../lib/cms";
+import { capabilities } from "../lib/capabilities";
+import { CapabilityIcon } from "./CapabilityIcon";
 
 export function ServicesSection({ content }: { content: Awaited<ReturnType<typeof getSiteContent>> }) {
-  return (<>
-<section id="services">
-        <span className="eyebrow">01 / CAPABILITIES</span>
-        <h2>Start with the work that matters.</h2>
-        <div className="cards">
-          {content.services.map((service, i) => <article key={i}>
-            <span className="eyebrow">{String(i + 1).padStart(2, "0")} ↗</span>
-            <h3>{service.title}</h3>
-            <p>{service.description}</p>
-          </article>)}
-        </div>
-      </section>
-  </>);
+  return (
+    <section id="services">
+      <h2>Capabilities</h2>
+      <ul className="cards capability-cards" role="list">
+        {capabilities.map((capability) => {
+          const description = content.services.find(
+            (service) => service.title === capability.title
+          )?.description ?? capability.summary;
+
+          return (
+            <li key={capability.slug} id={capability.slug === "software-assurance" ? "assurance" : undefined}>
+              <Link href={ `/capabilities/${capability.slug}`} className="capability-card" aria-labelledby={`card-${capability.slug}`}>
+                <CapabilityIcon path={capability.iconPath} />
+                <h3 id={`card-${capability.slug}`}>{capability.title}</h3>
+                <p>{description}</p>
+                <span aria-hidden="true">Explore capability →</span>
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
 }
