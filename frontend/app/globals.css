@@ -268,3 +268,76 @@ footer{padding:25px}
   from { opacity: .68; translate: 0 .65rem; }
   to { opacity: 1; translate: 0 0; }
 }
+
+.home-page .capability-cards {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 0;
+  gap: .85rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+
+.capability-card {
+  display: grid;
+  gap: .5rem;
+  align-content: start;
+  height: 100%;
+  padding: 1rem;
+  border-radius: .9rem;
+  border: 1px solid var(--line);
+  border-top: 3px solid #547659;
+  background: var(--paper);
+}
+
+.capability-card:hover {
+  background: #e9eddf;
+  text-decoration: none;
+}
+
+.capability-card:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 3px;
+}
+
+.capability-card:hover h3,
+.capability-card:focus-visible h3 {
+  text-decoration: underline;
+}
+
+.capability-card span {
+  font-size: .875rem;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.capability-icon {
+  box-sizing: content-box;
+  width: 2rem;
+  height: 2rem;
+  padding: .55rem;
+  border-radius: .75rem;
+  background: #e4eddf;
+  color: #173930;
+}
+
+.capability-detail {
+  max-width: 62rem;
+}
+
+.capability-heading {
+  margin-top: 2rem;
+}
+
+.capability-heading h1 {
+  font-size: clamp(2.35rem, 6vw, 4rem);
+  margin: 1rem 0;
+}
+
+.capability-detail li {
+  margin-block: .65rem;
+  line-height: 1.5;
+}
+
+.capability-detail .button {
+  margin-top: 1rem;
+}
