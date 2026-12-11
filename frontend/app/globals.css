@@ -394,3 +394,9 @@ footer{padding:25px}
     flex-wrap: wrap;
   }
 }
+
+.analytics-preferences{max-width:1320px;margin:0 auto;padding:24px 48px;border-top:1px solid var(--line)}
+.analytics-preferences p{font-size:14px;margin:0 0 12px}
+.analytics-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.analytics-actions button{padding:10px 16px;min-height:44px}
+@media(max-width:540px){.analytics-preferences{padding:24px}}
