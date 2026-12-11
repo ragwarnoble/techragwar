@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { WebsiteAnalytics } from "../components/WebsiteAnalytics";
 
 export const metadata: Metadata = {
   title: "Ragwar Tech & Consulting | Software Assurance & AI Engineering",
@@ -11,5 +12,5 @@ export const metadata: Metadata = {
 export default function Layout(
   { children }: Readonly<{ children: React.ReactNode }>
 ) {
-  return <html lang="en"><body>{children}</body></html>;
+  return <html lang="en"><body>{children}<WebsiteAnalytics /></body></html>;
 }
